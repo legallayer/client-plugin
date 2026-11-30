@@ -28,5 +28,5 @@ Read the file the request is about. Read another only when that file sends you t
 
 | When you meet | Read |
 | --- | --- |
-| a record or an id you do not recognise; a tool that is missing; a list that pages; a write that is refused | `client/specs/records.md` |
+| a record or an id you do not recognise; a tool that is missing; a list that pages; a result that names a page of the app (`ui`); a write that is refused | `client/specs/records.md` |
 | the connector itself | `client/meta.md` — `<connector>` |
