@@ -1,8 +1,8 @@
 # LegalLayer
 
 Work with your legal team from Claude. This plugin brings the LegalLayer connector and the skill
-that teaches Claude to use it: check on your company's Matters and Projects, ask your legal team
-for work, read and answer their messages, find and upload documents.
+that teaches Claude to use it: check on your company's Matters and Projects and open the page that shows them, ask your
+legal team for work, read and answer their messages, find and upload documents.
 
 You need a LegalLayer account. Claude acts as you, with your access and nothing more. Nothing here
 is legal advice.

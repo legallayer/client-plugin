@@ -1,6 +1,6 @@
 ---
 name: legallayer-client
-description: Use when someone at a company works with their legal team on LegalLayer, through the LegalLayer connector - "what's the status of our requests", "where does the deal stand", "start a deal", "what is the legal team waiting on from us", "ask legal for an NDA", "what did the lawyers say", "reply to them", "find the signed contract", "upload this document", "which of our companies is this for", "the term sheet in Terms". Covers checking on the company's Matters and Projects (what they may call requests and deals), asking the legal team for work, reading and answering their messages, Terms, finding and uploading documents, and the company's legal entities. It reports what the records say and never gives legal advice.
+description: Use when someone at a company works with their legal team on LegalLayer, through the LegalLayer connector - "what's the status of our requests", "where does the deal stand", "show me our deals", "is there a page for it", "start a deal", "what is the legal team waiting on from us", "ask legal for an NDA", "what did the lawyers say", "reply to them", "find the signed contract", "upload this document", "which of our companies is this for", "the term sheet in Terms". Covers checking on the company's Matters and Projects (what they may call requests and deals), opening the page of the app that shows what they asked for, link first, asking the legal team for work, reading and answering their messages, Terms, finding and uploading documents, and the company's legal entities. It reports what the records say and never gives legal advice.
 license: Apache-2.0
 compatibility: Requires the LegalLayer MCP connector named in client/meta.md, signed in with your LegalLayer account.
 ---
@@ -21,7 +21,7 @@ Read the file the request is about. Read another only when that file sends you t
 
 | When the person asks about | Read |
 | --- | --- |
-| their Matters and Projects (requests and deals, in their words): what is open, where one stands, what was said; starting a deal or a letter of intent; asking the legal team for work; sending a message; Terms | `client/specs/work.md` |
+| their Matters and Projects (requests and deals, in their words): seeing them, all or one, on a page of the app; what is open, where one stands, what was said; starting a deal or a letter of intent; asking the legal team for work; sending a message; Terms | `client/specs/work.md` |
 | a document: finding one, reading one, uploading one | `client/specs/files.md` |
 
 ## Reference, on demand
