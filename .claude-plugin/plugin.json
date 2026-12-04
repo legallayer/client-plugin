@@ -15,9 +15,8 @@
     "./skills"
   ],
   "mcpServers": "./.mcp.json",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "displayName": "LegalLayer",
-  "icon": "./assets/icon.png",
   "repository": "https://github.com/legallayer/client-plugin",
   "documentationUrl": "https://github.com/legallayer/client-plugin#readme",
   "supportUrl": "https://legallayer.ai/contact",

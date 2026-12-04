@@ -1,6 +1,6 @@
 {
   "name": "legallayer-client",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Work with your legal team: check on your Matters and Projects, ask for legal work, read and send messages, find and upload documents.",
   "author": {
     "name": "LegalLayer"
@@ -34,8 +34,6 @@
     "privacyPolicyURL": "https://legallayer.ai/legal/privacy",
     "termsOfServiceURL": "https://legallayer.ai/legal/terms",
     "brandColor": "#6B2233",
-    "brandColorDark": "#C58592",
-    "logo": "./assets/icon.png",
-    "composerIcon": "./assets/icon.png"
+    "brandColorDark": "#C58592"
   }
 }
