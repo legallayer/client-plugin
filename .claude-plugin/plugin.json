@@ -1,6 +1,6 @@
 {
   "name": "legallayer-client",
-  "description": "Work with your legal team: check on your Matters and Projects and open the page that shows them, ask for legal work, read and send messages, find and upload documents.",
+  "description": "Work with your legal team: check on your Matters, Projects and tasks and open the page that shows them, start a task, ask for legal work, read and send messages, find and upload documents.",
   "author": {
     "name": "LegalLayer"
   },
@@ -15,7 +15,7 @@
     "./skills"
   ],
   "mcpServers": "./.mcp.json",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "displayName": "LegalLayer",
   "repository": "https://github.com/legallayer/client-plugin",
   "documentationUrl": "https://github.com/legallayer/client-plugin#readme",
