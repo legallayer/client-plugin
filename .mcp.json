@@ -2,7 +2,7 @@
   "mcpServers": {
     "legallayer": {
       "type": "http",
-      "url": "https://api.legalbooks.ai/mcp"
+      "url": "https://api.legallayer.ai/mcp"
     }
   }
 }

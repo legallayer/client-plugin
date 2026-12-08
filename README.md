@@ -23,7 +23,7 @@ claude plugin install legallayer-client@legallayer-client
 
 ## Other hosts
 
-- **Claude on the web or desktop**: add the connector `https://api.legalbooks.ai/mcp` under
+- **Claude on the web or desktop**: add the connector `https://api.legallayer.ai/mcp` under
   Settings > Connectors, then add the folder `skills/legallayer-client` as a skill.
 - **Claude Cowork**: under **Customize > Plugins** choose **Add marketplace** and enter
   `legallayer/client-plugin`; under **Discover** select **legallayer-client** and **Install**; then

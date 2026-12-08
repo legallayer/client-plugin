@@ -10,7 +10,7 @@ Nothing here is legal advice, and nothing here replaces the legal team. `SKILL.m
 
 <connector>
 
-The connector is LegalLayer's MCP server, `https://api.legalbooks.ai/mcp` (streamable HTTP). Sign in with your LegalLayer account. The server lists the tools your access admits.
+The connector is LegalLayer's MCP server, `https://api.legallayer.ai/mcp` (streamable HTTP). Sign in with your LegalLayer account. The server lists the tools your access admits.
 
 </connector>
 
