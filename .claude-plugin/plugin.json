@@ -15,7 +15,7 @@
     "./skills"
   ],
   "mcpServers": "./.mcp.json",
-  "version": "0.12.1",
+  "version": "0.12.2",
   "displayName": "LegalLayer",
   "repository": "https://github.com/legallayer/client-plugin",
   "documentationUrl": "https://github.com/legallayer/client-plugin#readme",
