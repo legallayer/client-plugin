@@ -10,7 +10,7 @@
       "source": "./",
       "strict": true,
       "description": "Work with your legal team: check on your Matters, Projects and tasks and open the page that shows them, start a task, ask for legal work, read and send messages, find and upload documents.",
-      "version": "0.12.2",
+      "version": "0.12.3",
       "category": "productivity"
     }
   ]

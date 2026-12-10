@@ -4,7 +4,7 @@
 <finding_and_reading>
 
 - **Finding**: `list_files` for your company, a work item or an entity; its search covers names and stored text. No match is not proof: a file whose text could not be read matches by name only.
-- **Reading**: `get_file` lists a file's versions, newest first, and gives a version's text or a download link.
+- **Reading**: `get_file` lists a file's versions, newest first, and gives a version's text or a link to the file itself.
 
 </finding_and_reading>
 
