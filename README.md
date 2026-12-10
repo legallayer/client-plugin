@@ -15,5 +15,5 @@ the connector asks. If your account is not set up yet, ask your legal team.
 
 ## About this repository
 
-It is published from LegalLayer's own source at the commit `SOURCE.txt` names; changes are made
-there, not here. Licensed under Apache-2.0 (`LICENSE`).
+It is published from LegalLayer's own source, at the commit named in the text file beside this one;
+changes are made there, not here. It is open source under Apache-2.0.
