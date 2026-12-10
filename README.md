@@ -13,7 +13,7 @@ here is legal advice.
 Add the plugin from your assistant's plugin directory, then sign in with your LegalLayer account when
 the connector asks. If your account is not set up yet, ask your legal team.
 
-## About this repository
+## Where this comes from
 
 It is published from LegalLayer's own source, at the commit named in the text file beside this one;
 changes are made there, not here. It is open source under Apache-2.0.
