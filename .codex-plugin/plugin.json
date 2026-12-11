@@ -1,6 +1,6 @@
 {
   "name": "legallayer-client",
-  "version": "0.12.5",
+  "version": "0.12.6",
   "description": "Work with your legal team: check on your Matters, Projects and tasks and open the page that shows them, start a task, ask for legal work, read and send messages, find and upload documents.",
   "author": {
     "name": "LegalLayer"
