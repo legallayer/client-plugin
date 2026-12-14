@@ -1,7 +1,7 @@
 {
   "name": "legallayer-client",
-  "version": "0.13.2",
-  "description": "Work with your legal team: check on your Matters, Projects and tasks and open the page that shows them, start a task, ask for legal work, read and send messages, find and upload documents.",
+  "version": "0.14.0",
+  "description": "Work with your legal team: check on your company's work and open the page that shows it, start new work, ask for legal work, read and send messages, find and upload documents.",
   "author": {
     "name": "LegalLayer"
   },
@@ -16,7 +16,7 @@
   "interface": {
     "displayName": "LegalLayer",
     "shortDescription": "Work with your legal team",
-    "longDescription": "Check on your company's Matters, Projects and tasks and open the page that shows them, start a task such as a letter of intent, ask your legal team for work, read and answer their messages, and find and upload documents. You need a LegalLayer account; Codex acts as you, with your access and nothing more. Nothing here is legal advice.",
+    "longDescription": "Check on your company's work and open the page that shows it, start new work such as a letter of intent, ask your legal team for work, read and answer their messages, and find and upload documents. You need a LegalLayer account; Codex acts as you, with your access and nothing more. Nothing here is legal advice.",
     "capabilities": [
       "Read",
       "Write"

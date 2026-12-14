@@ -1,8 +1,8 @@
 # LegalLayer
 
 Work with your legal team from Claude or Codex. This plugin brings the LegalLayer connector and the
-skill that teaches the assistant to use it: check on your company's Matters, Projects and tasks and
-open the page that shows them, start a task, ask your legal team for work, read and answer their
+skill that teaches the assistant to use it: check on your company's work and
+open the page that shows it, start new work, ask your legal team for work, read and answer their
 messages, find and upload documents.
 
 You need a LegalLayer account. The assistant acts as you, with your access and nothing more. Nothing
