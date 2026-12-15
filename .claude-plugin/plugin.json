@@ -14,7 +14,7 @@
   "skills": [
     "./skills"
   ],
-  "version": "0.14.1",
+  "version": "0.14.2",
   "displayName": "LegalLayer",
   "repository": "https://github.com/legallayer/client-plugin",
   "documentationUrl": "https://github.com/legallayer/client-plugin#readme",

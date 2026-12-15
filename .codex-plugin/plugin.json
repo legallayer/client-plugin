@@ -1,6 +1,6 @@
 {
   "name": "legallayer-client",
-  "version": "0.14.1",
+  "version": "0.14.2",
   "description": "Work with your legal team: check on your company's work and open the page that shows it, start new work, ask for legal work, read and send messages, find and upload documents.",
   "author": {
     "name": "LegalLayer"
