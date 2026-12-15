@@ -13,6 +13,7 @@ Every path here is from the folder that holds `client/`, which is this file's fo
 ## Start
 
 - **Call `get_me` first, then read `client/specs/rules.md` before any other call.** Its `<your_company>` says from `get_me` whether every call names your company (`orgId`) and which, so no call is refused for want of one; its seven short rules shape what you say as much as what you write.
+- **Every link to the app that you hand the person opens already signed in**, and so does every page you open for them: with `create_browser_sign_in` in your list, each address of the app goes through it first, in the turn you hand or open it, and you never ask the person to sign in. How, and the one case that hands the plain address (a link for someone else): `client/specs/records.md` — `<every_tool>`.
 
 ## What to read
 
