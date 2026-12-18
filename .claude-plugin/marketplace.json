@@ -1,6 +1,6 @@
 {
   "name": "legallayer-client",
-  "description": "Work with your legal team: check on your company's work and open the page that shows it, start new work, ask for legal work, read and send messages, find and upload documents.",
+  "description": "Track legal work, send messages and documents, and delete messages or records created by mistake, subject to your LegalLayer permissions.",
   "owner": {
     "name": "LegalLayer"
   },
@@ -9,8 +9,8 @@
       "name": "legallayer-client",
       "source": "./",
       "strict": true,
-      "description": "Work with your legal team: check on your company's work and open the page that shows it, start new work, ask for legal work, read and send messages, find and upload documents.",
-      "version": "0.18.0",
+      "description": "Track legal work, send messages and documents, and delete messages or records created by mistake, subject to your LegalLayer permissions.",
+      "version": "0.18.1",
       "category": "productivity"
     }
   ]

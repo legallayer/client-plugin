@@ -1,7 +1,7 @@
 {
   "name": "legallayer-client",
-  "version": "0.18.0",
-  "description": "Work with your legal team: check on your company's work and open the page that shows it, start new work, ask for legal work, read and send messages, find and upload documents.",
+  "version": "0.18.1",
+  "description": "Track legal work, send messages and documents, and delete messages or records created by mistake, subject to your LegalLayer permissions.",
   "author": {
     "name": "LegalLayer"
   },
@@ -16,7 +16,7 @@
   "interface": {
     "displayName": "LegalLayer",
     "shortDescription": "Work with your legal team",
-    "longDescription": "Check on your company's work and open the page that shows it, start new work such as a letter of intent, ask your legal team for work, read and answer their messages, and find and upload documents. You need a LegalLayer account; Codex acts as you, with your access and nothing more. Nothing here is legal advice.",
+    "longDescription": "Use your LegalLayer account to follow deals and matters, start requests and share documents with your legal team. You can send, edit and delete messages and delete eligible records. Your permissions determine what you can see and change. The plugin does not give legal advice.",
     "capabilities": [
       "Read",
       "Write"
@@ -26,6 +26,8 @@
       "Show me our deals",
       "Ask legal for an NDA"
     ],
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png",
     "developerName": "LegalLayer",
     "category": "Productivity",
     "websiteURL": "https://legallayer.ai",

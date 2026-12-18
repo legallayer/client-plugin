@@ -1,6 +1,6 @@
 {
   "name": "legallayer-client",
-  "description": "Work with your legal team: check on your company's work and open the page that shows it, start new work, ask for legal work, read and send messages, find and upload documents.",
+  "description": "Track legal work, send messages and documents, and delete messages or records created by mistake, subject to your LegalLayer permissions.",
   "author": {
     "name": "LegalLayer"
   },
@@ -14,7 +14,8 @@
   "skills": [
     "./skills"
   ],
-  "version": "0.18.0",
+  "version": "0.18.1",
+  "icon": "./.claude-plugin/icon.png",
   "displayName": "LegalLayer",
   "repository": "https://github.com/legallayer/client-plugin",
   "documentationUrl": "https://github.com/legallayer/client-plugin#readme",
