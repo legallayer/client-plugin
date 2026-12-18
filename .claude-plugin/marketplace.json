@@ -10,7 +10,7 @@
       "source": "./",
       "strict": true,
       "description": "Track legal work, send messages and documents, and delete messages or records created by mistake, subject to your LegalLayer permissions.",
-      "version": "0.18.1",
+      "version": "0.18.2",
       "category": "productivity"
     }
   ]
