@@ -13,6 +13,7 @@ Every path here is from the folder that holds `client/`, which is this file's fo
 ## Start
 
 - **Call `get_me` first, then read `client/specs/rules.md` before any other call.** Its `<your_company>` says from `get_me` whether every call names your company (`orgId`) and which, so no call is refused for want of one; its seven short rules shape what you say as much as what you write.
+- **When the person wants to see something, give the matching dynamic page link and stop.** Use `client/specs/work.md` — `<a_page_for_a_task>` before fetching content. Exclude archives unless expressly requested. Read records for an explicit answer in chat, a count, report, comparison, verification or any part the page cannot cover. Carry out requested actions.
 - **Every link to the app that you hand the person opens already signed in**, and so does every page you open for them: with `create_browser_sign_in` in your list (listed by name only counts: load it), each address of the app, a record's page or a fixed one, goes through it first, in the turn you hand or open it, and you never ask the person to sign in. How, and the one case that hands the plain address (a link for someone else): `client/specs/records.md` — `<every_tool>`.
 
 ## What to read
