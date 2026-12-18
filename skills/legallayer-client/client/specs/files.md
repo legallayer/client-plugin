@@ -1,6 +1,8 @@
 <module>specs/files.md</module>
 <title>Documents</title>
 
+Start with `client/specs/work.md` — `<a_page_for_a_task>`. Use the matching page for document tasks, including uploads and new versions where offered. Only read file content or transfer bytes for explicit direct work or a part the page cannot cover.
+
 <finding_and_reading>
 
 - **Finding**: `list_files` for your company, an item or an entity; its search covers names and stored text. No match is not proof: a file whose text could not be read matches by name only.
