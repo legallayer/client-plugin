@@ -1,6 +1,6 @@
 {
   "name": "legallayer-client",
-  "version": "0.19.0",
+  "version": "0.20.0",
   "description": "Track legal work, send messages and documents, and delete messages or records created by mistake, subject to your LegalLayer permissions.",
   "author": {
     "name": "LegalLayer"
