@@ -14,7 +14,7 @@
   "skills": [
     "./skills"
   ],
-  "version": "0.22.0",
+  "version": "0.23.0",
   "icon": "./.claude-plugin/icon.png",
   "displayName": "LegalLayer",
   "repository": "https://github.com/legallayer/client-plugin",
