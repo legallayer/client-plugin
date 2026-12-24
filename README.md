@@ -5,7 +5,7 @@ on a deal, start a matter, open its page or find a document. You need a LegalLay
 
 ## When AI writes a reply
 
-When LegalLayer’s AI assistant is asked for something (a mention, a direct message or a task),
+When LegalLayer’s AI assistant receives a request, including a reply in a Slack thread it is following,
 LegalLayer sends the request and relevant messages, records and document content to
 the selected AI provider. Supported providers include Google (Gemini), OpenAI, Moonshot AI, xAI
 and Z.ai. The selected provider runs the model that writes replies and can draft, review or revise
