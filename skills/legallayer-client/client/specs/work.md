@@ -43,6 +43,7 @@ Start at the first step of the requested task. Carry forward the company, target
 - **What is open.** Use `list_items`, narrowed by kind and status. `search` finds any item by name, id or link. `get_item` gives one item in full, with the titles above it.
 - **Where a deal stands.** With stage support, use `list_items` with `kind: "deal"` for both stages or add `dealStage: "prospect"` or `"active"` for one. `get_item` with its tree shows the work under it. For steps use `list_items` with `kind: "task"`. Say separately how the negotiation is going and what work is open.
 - **What was said.** `list_messages` by the item reads its whole conversation, newest first. Read it before answering a question about the item (`<statuses>`).
+- **Everything, or what is new.** `list_conversations` reads every conversation the person may read in one order, newest first, and with `unread=true` only what they have not read. Reading marks nothing as read. Call `mark_read` only when they ask, with the newest message you showed them, and `threadId` for one conversation. Leave `threadId` out, which marks every conversation, only after an unread list with no filter, read to the last page.
 - **Pins** (`add_pin`, `remove_pin`) mark the items the person follows. A list filtered to pinned shows them.
 
 </following>
